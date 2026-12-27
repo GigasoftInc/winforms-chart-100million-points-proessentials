@@ -71,7 +71,7 @@ and achieve comparable frame rates.
 | WPF | ~15ms | ~17 FPS |
 
 For a WPF implementation see:
-➡️ [wpf-chart-100million-points-proessentials](https://github.com/GigasoftInc/wpf-chart-fast-100m-points-proessentials)
+➡️ [wpf-chart-fast-100m-points-proessentials](https://github.com/GigasoftInc/wpf-chart-fast-100m-points-proessentials)
 
 ---
 
@@ -130,7 +130,7 @@ from nuget.org. Package restore happens automatically on build.
 
 ## Related
 
-- [WPF version — wpf-chart-100million-points-proessentials](https://github.com/GigasoftInc/wpf-chart-100million-points-proessentials)
+- [WPF version — wpf-chart-fast-100m-points-proessentials](https://github.com/GigasoftInc/wpf-chart-fast-100m-points-proessentials)
 - [Plot 100 Million Points — 5-Library Comparison](https://gigasoft.com/blog/plot-100-million-points-wpf-comparison)
 - [Performance — GPU Architecture Comparison](https://gigasoft.com/why-proessentials/performance)
 - [No-hassle evaluation download](https://gigasoft.com/net-chart-component-wpf-winforms-download)
